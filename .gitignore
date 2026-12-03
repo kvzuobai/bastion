@@ -1,0 +1,22 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets & Keys (NEVER COMMIT)
+.env
+.env.*
+*.key
+*.mnemonic
+.bastion-secrets/
+
+# Node / Web
+web/node_modules/
+web/dist/
+web/.vite/
+
+# Build & Test artifacts
+*.exe
+*.out
+coverage.txt
