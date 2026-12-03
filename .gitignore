@@ -20,3 +20,5 @@ web/.vite/
 *.exe
 *.out
 coverage.txt
+
+web/package-lock.json
